@@ -609,3 +609,34 @@ body.tpmob #wxBar,body.shphone #wxBar{padding-right:56px!important}
 #shp.qcPg .miGt{display:flex!important;flex-wrap:wrap;justify-content:flex-start;align-items:center}
 #shp.qcPg .miGt button{flex:0 0 auto!important;max-width:none;display:inline-flex!important;align-items:center;height:28px;background:transparent!important;border:var(--tp-edge)!important;color:var(--tp-text)!important}
 #shp.qcPg .miGt button.ok{background:rgba(47,158,91,.16)!important;border-color:#2f9e5b!important;color:#5fd18f!important}
+
+/* ---------- v66.49 Crew Roster: one line per person, phone beside the name, smaller controls ---------- */
+#shp.rosPg>.hint{margin:4px 0 6px!important;font-size:13px}
+#shp.rosPg h2.sec{margin:14px 0 4px!important}
+#shp.rosPg .qrow2.rosR{display:flex!important;align-items:center;gap:8px!important;padding:5px 4px!important;min-height:0!important;margin:0!important;border-bottom:1px solid var(--tp-line)}
+#shp.rosPg .rosR .nm{flex:1 1 auto;min-width:0;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+#shp.rosPg .rosR .nm b{font:700 15px var(--tp-font-head)!important;color:var(--tp-text)}
+#shp.rosPg .rosR .rosPh{font:400 14px var(--tp-font);color:var(--tp-text-muted);text-decoration:none;white-space:nowrap}
+#shp.rosPg .rosR .rosPh:hover{color:var(--tp-accent)}
+#shp.rosPg .rosR .rosOn{font:600 12px var(--tp-font);color:var(--tp-accent);background:var(--tp-accent-soft,rgba(63,176,168,.15));padding:2px 8px;border-radius:999px;white-space:nowrap}
+#shp.rosPg .rosR select{flex:0 0 220px!important;width:220px!important;max-width:220px!important;min-height:32px!important;height:32px;padding:0 8px!important;font-size:13.5px!important;border-radius:var(--tp-radius-sm)!important;margin:0!important}
+#shp.rosPg .rosR button{flex:none!important;width:auto!important;min-width:0!important;min-height:32px!important;height:32px;padding:0 12px!important;font:700 13px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;margin:0!important}
+@media (max-width:760px){
+ #shp.rosPg .qrow2.rosR{flex-wrap:wrap;padding:6px 2px!important;row-gap:6px!important}
+ #shp.rosPg .rosR .nm{flex:1 1 100%}
+ #shp.rosPg .rosR select{flex:1 1 100%!important;width:100%!important;max-width:none!important}
+ #shp.rosPg .rosR button{flex:1 1 0!important;padding:0 6px!important}
+}
+
+/* ---------- v66.49 side menu: tighter project tiles ---------- */
+#shSide .xjob{margin-bottom:6px!important;padding:5px 8px 5px 12px!important;min-height:0!important}
+#shSide .xjob.tpBar,#shSide .xjob[style]{padding-left:12px!important}
+#shSide .xjob b{line-height:1.2}
+#shSide .xjob small{line-height:1.2;margin-top:1px}
+#shp.rosPg .rosR .rosPh,#shp.rosPg .rosR .rosPh:visited{color:var(--tp-text-muted)!important;text-decoration:none!important}
+#shp.rosPg .rosR .rosPh:hover{color:var(--tp-accent)!important}
+@media (min-width:761px){#shp.rosPg .rosR button[data-qa="rmv"]{width:84px!important}#shp.rosPg .rosR button[data-lof]{width:108px!important}#shp.rosPg .rosR button[data-qa="rrm"]{width:78px!important}}
+#mod #shp.rosPg .rosR a.rosPh,#mod #shp.rosPg .rosR a.rosPh:visited{color:var(--tp-text-muted)!important;background:none!important}
+#mod #shp.rosPg .rosR a.rosPh:hover{color:var(--tp-accent)!important}
+#shp.rosPg .rosR button{white-space:nowrap}
+@media (min-width:761px){#shp.rosPg .rosR button[data-lof]{width:118px!important}}
