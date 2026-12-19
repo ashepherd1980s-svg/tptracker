@@ -731,3 +731,6 @@ button.tpExF:hover{color:var(--tp-text)!important;border-color:var(--tp-accent)!
 /* ---------- v66.60 Check In list: every row has the same edge, so names line up; more room after the green line ---------- */
 #mod .xcrew .qrow2{border-left:4px solid transparent!important;padding-left:14px!important;box-sizing:border-box}
 #mod .xcrew .qrow2[style*="border-left"]{border-left-color:#2f9e5b!important}
+/* v66.62 Export Today on End My Day, beside the folder button */
+#shp.eodPg .drpHd button.drpExT{margin-left:auto!important;flex:none!important;width:auto!important;min-height:36px!important;height:36px;padding:0 16px!important;font:700 14px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;background:var(--tp-accent)!important;border:0!important;color:#06191a!important}
+#shp.eodPg .drpHd button.drpExT+button.tpExF{margin-left:8px!important}
