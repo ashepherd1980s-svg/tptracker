@@ -233,3 +233,12 @@ body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJ
 /* stacked cards: the same space between each one */
 :is(#shopHome,#mod) .rec{margin-top:0!important;margin-bottom:var(--tp-stack)!important}
 #shopHome .tpNotes,#shopHome #qAcc{margin-bottom:var(--tp-stack)!important}
+
+/* ---------- v66.17 job quick nav: Overview / Vendor Catalog / Export Today ---------- */
+#shopHome .shTop{display:flex!important;align-items:center;gap:12px;flex-wrap:wrap}
+#shopHome .tpNav{margin-left:auto;display:inline-flex;gap:4px;padding:4px;border-radius:var(--tp-radius);border:var(--tp-edge);background:rgba(255,255,255,.02)}
+#shopHome .tpNav button{display:inline-flex!important;align-items:center;min-height:38px;padding:0 14px!important;border:0!important;border-radius:var(--tp-radius-sm)!important;background:transparent!important;color:var(--tp-text-muted);font:700 14px var(--tp-font)!important;width:auto!important;margin:0!important;white-space:nowrap}
+#shopHome .tpNav button:hover{color:var(--tp-text);background:rgba(255,255,255,.05)!important}
+#shopHome .tpNav button.on{background:rgba(255,255,255,.08)!important;color:var(--tp-text)}
+#shopHome .tpNav button[data-tpn="ex"]{color:var(--tp-accent)}
+@media (max-width:819px){#shopHome .tpNav{order:9;margin-left:0;width:100%;display:flex}#shopHome .tpNav button{flex:1;justify-content:center;padding:0 6px!important;font-size:13px!important}}
