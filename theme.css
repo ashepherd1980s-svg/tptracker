@@ -742,3 +742,6 @@ button.tpExF:hover{color:var(--tp-text)!important;border-color:var(--tp-accent)!
 #shopHome .tpNotes .tnMore{min-height:24px!important}
 #shopHome .tpNotes .tnUrg,#shopHome .tpNotes .tnDueC{padding:2px 7px!important}
 #shopHome .tpNotes .tnAdd{margin-bottom:8px!important}
+/* v66.64 Priority Notes: slightly smaller text and checkbox */
+#shopHome .tpNotes .tnTx{font-size:14px!important}
+#shopHome .tpNotes .tnChk{width:15px!important;height:15px!important;min-width:15px!important;min-height:15px!important;border-radius:4px!important;font-size:10px!important}
