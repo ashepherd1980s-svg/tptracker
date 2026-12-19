@@ -543,3 +543,39 @@ body.tpmob #wxBar,body.shphone #wxBar{padding-right:56px!important}
 }
 @media (prefers-reduced-motion:reduce){#shp.qcPg .qcStat.anim .qcBar i,#shp.qcPg .qcStat.anim .qcT{animation:none}}
 #shp.qcPg button.qcPrint,#shp.qcPg button.qcMan{white-space:nowrap}
+
+/* ---------- v66.46 QC Checklist: room under the header, Print same size as Manuals,
+   full-width compact rows, small sign-off buttons (green = signed, red = Hold Point waiting) ---------- */
+#shp.qcPg .qcStat{margin-top:18px!important}
+#shp.qcPg button.qcPrint{min-height:44px!important;padding:0 16px!important;font:700 14.5px var(--tp-font)!important;box-shadow:none}
+/* section headers stretch the full width */
+#shp.qcPg .miSec{width:100%!important;box-sizing:border-box;margin:8px 0 0!important;min-height:40px!important;padding:8px 14px!important;border-radius:var(--tp-radius)!important;background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;color:var(--tp-text)!important;font:800 14.5px var(--tp-font)!important;letter-spacing:.02em}
+#shp.qcPg .miSec small{margin-left:auto;font-size:12.5px!important;color:var(--tp-text-muted)!important}
+/* step rows */
+#shp.qcPg .miRow{grid-template-columns:minmax(0,1fr) auto!important;align-items:center;gap:6px 12px!important;padding:6px 10px!important;margin:0!important;border-bottom:1px solid var(--tp-line)!important;box-sizing:border-box}
+#shp.qcPg .miRow .t{font-size:14.5px!important;font-weight:700;line-height:1.3}
+#shp.qcPg .miRow .t b{font-size:11.5px;letter-spacing:.06em;margin-left:6px}
+#shp.qcPg .miRow .m{font-size:12.5px!important;line-height:1.35;margin-top:2px;color:var(--tp-text-muted)}
+#shp.qcPg .miRow.hold{background:rgba(224,72,58,.07)!important;border-left:3px solid #e0483a!important;padding-left:9px!important}
+#shp.qcPg .miRow .tpEmL{display:inline!important;min-height:0!important;height:auto!important;padding:0 2px!important;margin:0!important;border:0!important;background:none!important;color:var(--tp-accent)!important;font:700 12.5px var(--tp-font)!important;text-decoration:underline;width:auto!important}
+#shp.qcPg .miGt{margin-top:4px!important;gap:4px!important}
+#shp.qcPg .miGt button{min-height:28px!important;padding:0 10px!important;font:700 12.5px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;width:auto!important;margin:0!important}
+/* sign-off buttons */
+#shp.qcPg .miSig{display:flex!important;gap:6px!important;flex-wrap:nowrap;justify-content:flex-end}
+#shp.qcPg .miSig button{width:168px!important;min-width:0!important;min-height:38px!important;padding:4px 8px!important;margin:0!important;border-radius:var(--tp-radius-sm)!important;border:1px solid var(--tp-line)!important;background:rgba(255,255,255,.04)!important;color:var(--tp-text)!important;display:flex!important;flex-direction:column;justify-content:center;align-items:center;gap:1px;line-height:1.15;text-align:center}
+#shp.qcPg .miSig button b{display:block;font:800 11px/1.1 var(--tp-font)!important;letter-spacing:.07em;color:var(--tp-text-muted)!important}
+#shp.qcPg .miSig button span{display:block;max-width:100%;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#shp.qcPg .miSig button.H:not(.done){background:#b3342b!important;border-color:#b3342b!important;color:#fff!important}
+#shp.qcPg .miSig button.H:not(.done) b{color:#ffd9d5!important}
+#shp.qcPg .miSig button.done{background:#2f9e5b!important;border-color:#2f9e5b!important;color:#fff!important}
+#shp.qcPg .miSig button.done b{color:#e3ffee!important}
+#shp.qcPg .miSig button:hover{filter:brightness(1.12)}
+@media (max-width:760px){
+ #shp.qcPg .miRow{grid-template-columns:1fr!important}
+ #shp.qcPg .miSig{justify-content:flex-start;flex-wrap:wrap}
+ #shp.qcPg .miSig button{width:calc(50% - 3px)!important}
+}
+#shp.qcPg .miSig button{width:192px!important}
+#shp.qcPg .miSig button span{font-size:11.5px}
+@media (max-width:760px){#shp.qcPg .miSig button{width:calc(50% - 3px)!important}}
+#shp.qcPg .miRow .t b{white-space:nowrap}
