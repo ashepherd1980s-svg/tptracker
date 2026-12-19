@@ -484,3 +484,17 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 #shopHome .tpNotes .tnMore span{font-size:13px;margin:0}
 #shopHome .tpNotes .tnDesc2{margin-left:0}
 }
+
+/* ---------- v66.43 top bar: when the job color strip shows across the top, the bar's
+   items center in the space below the strip, not behind it ---------- */
+body{--tpBandH:0px}
+body.tpBand{--tpBandH:6px}
+body.tpBand.tpmob,body.tpBand.shphone{--tpBandH:3px}
+body.tpBand #wxBar{box-sizing:border-box!important;padding-top:calc(4px + var(--tpBandH))!important}
+body.tpBand.tpmob #wxBar,body.tpBand.shphone #wxBar{padding-top:calc(10px + var(--tpBandH))!important}
+/* the ? help button sits on the bar's center line (40px bar on computer, 64px on phone) */
+body.tpmob #hlpB,body.shphone #hlpB{top:calc(15px + var(--tpBandH)/2 + env(safe-area-inset-top))!important}
+body.tpBand.tpmob #tpLogo[src],body.tpBand.shphone #tpLogo[src]{transform:translateY(calc(var(--tpBandH)/2))}
+body.tpBand.tpmob #tpBk,body.tpBand.shphone #tpBk{transform:translateY(calc(var(--tpBandH)/2))}
+body.tpmob #hlpB,body.shphone #hlpB{right:12px!important}
+body.tpmob #wxBar,body.shphone #wxBar{padding-right:56px!important}
