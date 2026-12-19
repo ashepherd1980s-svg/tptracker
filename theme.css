@@ -454,3 +454,33 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 #mod .xcrew .qrow2 .nm b{font-size:15px!important}
 #mod .xcrew .qrow2 .nm small{font-size:12.5px!important}
 #mod .xcrew .qrow2 button{min-height:34px!important;padding:0 16px!important;font:700 13.5px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;width:auto!important;flex:none!important;min-width:110px}
+
+/* ---------- v66.42 Priority Notes: optional description, Details toggle, Edit ---------- */
+#shopHome .tpNotes .tnDesc{flex:1 1 100%;width:100%!important;min-height:40px;padding:9px 14px;border-radius:10px;border:1px solid var(--tp-line);background:rgba(0,0,0,.25);color:var(--tp-text);font:15px/1.35 var(--tp-font);resize:vertical}
+#shopHome .tpNotes .tnRow{flex-wrap:wrap}
+#shopHome .tpNotes .tnBody{flex:1 1 0!important}
+#shopHome .tpNotes .tnMore{flex:none;width:auto!important;min-height:28px!important;padding:0 10px!important;border-radius:var(--tp-radius-sm)!important;background:transparent!important;border:1px solid var(--tp-line)!important;color:var(--tp-text-muted)!important;font:700 12.5px var(--tp-font)!important;margin:0!important}
+#shopHome .tpNotes .tnMore span{display:inline-block;margin-left:3px;transition:transform .15s}
+#shopHome .tpNotes .tnMore.on{color:var(--tp-text)!important;border-color:var(--tp-accent)!important}
+#shopHome .tpNotes .tnMore.on span{transform:rotate(180deg)}
+#shopHome .tpNotes .tnEdB{font-size:15px!important}
+#shopHome .tpNotes .tnDesc2{flex:1 1 100%;margin:2px 0 3px 28px;padding:8px 12px;border-left:2px solid var(--tp-line);color:var(--tp-text-muted);font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+#shopHome .tpNotes .tnEd{display:flex;flex-direction:column;gap:8px;padding:10px 12px;border-radius:10px;background:var(--tp-glass);border:1px solid var(--tp-accent)}
+#shopHome .tpNotes .tnEd input,#shopHome .tpNotes .tnEd textarea{width:100%!important;min-height:40px;padding:8px 12px;border-radius:var(--tp-radius-sm);border:1px solid var(--tp-line);background:rgba(0,0,0,.25);color:var(--tp-text);font:15px/1.35 var(--tp-font);color-scheme:dark;box-sizing:border-box}
+#shopHome .tpNotes .tnEd textarea{resize:vertical}
+#shopHome .tpNotes .tnEdR{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#shopHome .tpNotes .tnEdR label{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--tp-text-muted)}
+#shopHome .tpNotes .tnEdR label input{width:auto!important}
+#shopHome .tpNotes .tnEdC,#shopHome .tpNotes .tnEdS{width:auto!important;min-height:36px!important;padding:0 16px!important;border-radius:var(--tp-radius-sm)!important;font:700 14px var(--tp-font)!important;margin:0!important}
+#shopHome .tpNotes .tnEdC{background:transparent!important;border:1px solid var(--tp-line)!important;color:var(--tp-text-muted)!important}
+#shopHome .tpNotes .tnEdS{background:var(--tp-accent)!important;border:0!important;color:#06191a!important}
+/* phone: description sits under the subject; Details shows as a small arrow */
+@media (max-width:760px){
+#shopHome .tpNotes .tnText{order:0;flex:1 1 100%!important}
+#shopHome .tpNotes .tnDesc{order:1}
+#shopHome .tpNotes .tnDue{order:2}#shopHome .tpNotes .tnPri{order:3}
+#shopHome .tpNotes .tnAddB{order:4;flex:1 1 auto!important}
+#shopHome .tpNotes .tnMore{font-size:0!important;padding:0 8px!important;min-width:30px}
+#shopHome .tpNotes .tnMore span{font-size:13px;margin:0}
+#shopHome .tpNotes .tnDesc2{margin-left:0}
+}
