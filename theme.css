@@ -242,3 +242,4 @@ body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJ
 #shopHome .tpNav button.on{background:rgba(255,255,255,.08)!important;color:var(--tp-text)}
 #shopHome .tpNav button[data-tpn="ex"]{color:var(--tp-accent)}
 @media (max-width:819px){#shopHome .tpNav{order:9;margin-left:0;width:100%;display:flex}#shopHome .tpNav button{flex:1;justify-content:center;padding:0 6px!important;font-size:13px!important}}
+body #shopHome .shTop .tpNav button:not(.on){background:transparent!important;border:0!important}
