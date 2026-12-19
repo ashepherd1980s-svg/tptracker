@@ -116,7 +116,7 @@
 #shopHome.tpJobAny .xneed summary b{font-weight:var(--tp-head-weight)!important}
 @media screen and (min-width:820px){
   #shopHome.tpJobAny .xneed{background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;box-shadow:none!important;border-radius:var(--tp-radius)!important;position:relative}
-  #shopHome.tpJobAny .xneed::before{content:"";position:absolute;left:-1px;top:var(--tp-radius);bottom:var(--tp-radius);width:4px;background:var(--tp-brand);pointer-events:none}
+  #shopHome.tpJobAny .xneed::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:var(--tp-brand);pointer-events:none}
 }
 
 /* ---------- Job notes (above Quick access, computer and phone) ---------- */
@@ -212,11 +212,11 @@ body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJ
 /* ---------- v66.16 color bars: the card keeps its rounded edge all the way round;
    the job/status color is a straight bar just inside the left edge ---------- */
 :is(#shSide,#shopHome,#mod) .tpBar{position:relative;border-left:var(--tp-edge)!important}
-/* the color bar is a straight line on the left edge, between the rounded top and bottom corners */
-:is(#shSide,#shopHome,#mod) .tpBar::before{content:""!important;position:absolute!important;left:-1px!important;top:var(--tp-radius)!important;bottom:var(--tp-radius)!important;width:var(--tpbw,4px)!important;height:auto!important;background:var(--tpbc,var(--tp-brand))!important;border:0!important;border-radius:0!important;clip-path:none!important;transform:none!important;display:block!important;pointer-events:none}
+/* the color bar is a straight line on the left edge, the full height of the tile */
+:is(#shSide,#shopHome,#mod) .tpBar::before{content:""!important;position:absolute!important;left:-1px!important;top:-1px!important;bottom:-1px!important;width:3px!important;height:auto!important;background:var(--tpbc,var(--tp-brand))!important;border:0!important;border-radius:0!important;clip-path:none!important;transform:none!important;display:block!important;pointer-events:none}
 :is(#shSide,#shopHome,#mod) .tpBar>*{position:relative}
 #shopHome .tpNotes .tnRow.pri{border-left:var(--tp-edge)!important;position:relative}
-#shopHome .tpNotes .tnRow.pri::before{content:"";position:absolute;left:-1px;top:var(--tp-radius);bottom:var(--tp-radius);width:4px;background:#e0483a;pointer-events:none}
+#shopHome .tpNotes .tnRow.pri::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:#e0483a;pointer-events:none}
 #shopHome .shTop>h1[style*="border-left"]{border-top-left-radius:0!important;border-bottom-left-radius:0!important}
 
 /* ---------- side menu: never scrolls sideways ---------- */
