@@ -334,3 +334,6 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 /* ---------- v66.29 smaller buttons under each report (Shipping, Receiving, Still out) ---------- */
 #shp .rec .row{margin-top:10px!important;gap:8px!important;justify-content:flex-start}
 #shp .rec .row>button{flex:0 0 auto!important;min-height:34px!important;padding:0 14px!important;font-size:13.5px!important;border-radius:var(--tp-radius-sm)!important}
+/* v66.30 report buttons a touch smaller again */
+#shp .rec .row>button{min-height:30px!important;padding:0 12px!important;font-size:13px!important}
+#shp .rec .row{margin-top:8px!important;gap:6px!important}
