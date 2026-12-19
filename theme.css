@@ -718,3 +718,12 @@ button.tpExF:hover{color:var(--tp-text)!important;border-color:var(--tp-accent)!
 #shp.qdsr>.row button.tpExF{width:40px!important;height:40px!important;margin:0 0 0 2px!important}
 #shp.eodPg .drpHd{margin:16px 0 8px}
 #shp.eodPg .drpHd button.tpExF{width:36px!important;height:36px!important;margin:0 2px 0 auto!important}
+
+/* ---------- v66.59 Start / Track / End My Day menu in the page header ---------- */
+#mod .mh .tpDayNav{margin-left:auto;display:inline-flex;gap:4px;padding:4px;border-radius:var(--tp-radius);border:var(--tp-edge);background:rgba(255,255,255,.02);flex:none}
+#mod .mh .tpDayNav button{flex:none!important;display:inline-flex!important;align-items:center;min-height:38px!important;padding:0 14px!important;border:0!important;border-radius:var(--tp-radius-sm)!important;background:transparent!important;color:var(--tp-text-muted)!important;font:700 14px var(--tp-font)!important;width:auto!important;margin:0!important;white-space:nowrap}
+#mod .mh .tpDayNav button:hover{color:var(--tp-text)!important;background:rgba(255,255,255,.05)!important}
+#mod .mh .tpDayNav button.on{background:var(--tp-accent)!important;color:#06191a!important}
+@media (max-width:819px){#mod .mh .tpDayNav{order:9;margin-left:0;width:100%;display:flex}#mod .mh .tpDayNav button{flex:1!important;justify-content:center;padding:0 6px!important;font-size:13px!important}}
+#mod .mh>button[data-qk="sh_wrap"]{display:none!important}
+@media (max-width:819px){#mod .mh .tpDayNav{box-sizing:border-box;max-width:100%}#mod .mh .tpDayNav button{min-width:0!important;padding:0 4px!important;font-size:12.5px!important}}
