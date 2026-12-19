@@ -498,3 +498,8 @@ body.tpBand.tpmob #tpLogo[src],body.tpBand.shphone #tpLogo[src]{transform:transl
 body.tpBand.tpmob #tpBk,body.tpBand.shphone #tpBk{transform:translateY(calc(var(--tpBandH)/2))}
 body.tpmob #hlpB,body.shphone #hlpB{right:12px!important}
 body.tpmob #wxBar,body.shphone #wxBar{padding-right:56px!important}
+
+/* ---------- v66.44 Track My Day: category sits tight on the task name; the space goes under the task, above the buttons ---------- */
+#mod .rec.trk .trh.hasc{row-gap:2px!important}
+#mod .rec.trk .trh.hasc button.xtdel{min-height:26px!important;height:26px}
+#mod .rec.trk .qta{margin:14px 0 10px!important}
