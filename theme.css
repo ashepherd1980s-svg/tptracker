@@ -734,3 +734,11 @@ button.tpExF:hover{color:var(--tp-text)!important;border-color:var(--tp-accent)!
 /* v66.62 Export Today on End My Day, beside the folder button */
 #shp.eodPg .drpHd button.drpExT{margin-left:auto!important;flex:none!important;width:auto!important;min-height:36px!important;height:36px;padding:0 16px!important;font:700 14px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;background:var(--tp-accent)!important;border:0!important;color:#06191a!important}
 #shp.eodPg .drpHd button.drpExT+button.tpExF{margin-left:8px!important}
+
+/* ---------- v66.63 Priority Notes: slightly shorter rows, smaller gaps ---------- */
+#shopHome .tpNotes .tnList{gap:4px!important}
+#shopHome .tpNotes .tnRow{min-height:36px!important;padding:4px 6px 4px 12px!important;gap:8px!important}
+#shopHome .tpNotes .tnIco{width:26px!important;height:26px!important;min-height:26px!important;font-size:15px!important}
+#shopHome .tpNotes .tnMore{min-height:24px!important}
+#shopHome .tpNotes .tnUrg,#shopHome .tpNotes .tnDueC{padding:2px 7px!important}
+#shopHome .tpNotes .tnAdd{margin-bottom:8px!important}
