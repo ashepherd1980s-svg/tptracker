@@ -605,3 +605,7 @@ body.tpmob #wxBar,body.shphone #wxBar{padding-right:56px!important}
  #shp.qcPg .miCols{flex:1 1 100%;justify-content:space-between;margin:0}
 }
 @media (max-width:760px){#shp.qcPg .miCols i{font-size:9.5px;white-space:nowrap;letter-spacing:.03em}}
+/* v66.48 data sheet buttons keep their natural size under the step */
+#shp.qcPg .miGt{display:flex!important;flex-wrap:wrap;justify-content:flex-start;align-items:center}
+#shp.qcPg .miGt button{flex:0 0 auto!important;max-width:none;display:inline-flex!important;align-items:center;height:28px;background:transparent!important;border:var(--tp-edge)!important;color:var(--tp-text)!important}
+#shp.qcPg .miGt button.ok{background:rgba(47,158,91,.16)!important;border-color:#2f9e5b!important;color:#5fd18f!important}
