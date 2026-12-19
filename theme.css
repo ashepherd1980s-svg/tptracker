@@ -116,7 +116,7 @@
 #shopHome.tpJobAny .xneed summary b{font-weight:var(--tp-head-weight)!important}
 @media screen and (min-width:820px){
   #shopHome.tpJobAny .xneed{background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;box-shadow:none!important;border-radius:var(--tp-radius)!important;position:relative}
-  #shopHome.tpJobAny .xneed::before{content:"";position:absolute;left:0;top:9px;bottom:9px;width:4px;background:var(--tp-brand)}
+  #shopHome.tpJobAny .xneed::before{content:"";position:absolute;inset:-1px;border:4px solid var(--tp-brand);border-radius:inherit;clip-path:inset(0 calc(100% - var(--tp-radius) - 1px) 0 0);pointer-events:none}
 }
 
 /* ---------- Job notes (above Quick access, computer and phone) ---------- */
@@ -212,10 +212,11 @@ body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJ
 /* ---------- v66.16 color bars: the card keeps its rounded edge all the way round;
    the job/status color is a straight bar just inside the left edge ---------- */
 :is(#shSide,#shopHome,#mod) .tpBar{position:relative;border-left:var(--tp-edge)!important}
-:is(#shSide,#shopHome,#mod) .tpBar::before{content:""!important;position:absolute!important;left:0!important;top:9px!important;bottom:9px!important;width:var(--tpbw,4px)!important;height:auto!important;background:var(--tpbc,var(--tp-brand))!important;border:0!important;border-radius:0!important;transform:none!important;display:block!important;pointer-events:none}
+/* the color bar runs down the left edge and follows the rounded corners at the top and bottom */
+:is(#shSide,#shopHome,#mod) .tpBar::before{content:""!important;position:absolute!important;inset:-1px!important;width:auto!important;height:auto!important;background:none!important;border:var(--tpbw,4px) solid var(--tpbc,var(--tp-brand))!important;border-radius:inherit!important;clip-path:inset(0 calc(100% - var(--tp-radius) - 1px) 0 0)!important;transform:none!important;display:block!important;pointer-events:none;box-sizing:border-box!important}
 :is(#shSide,#shopHome,#mod) .tpBar>*{position:relative}
 #shopHome .tpNotes .tnRow.pri{border-left:var(--tp-edge)!important;position:relative}
-#shopHome .tpNotes .tnRow.pri::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:4px;background:#e0483a}
+#shopHome .tpNotes .tnRow.pri::before{content:"";position:absolute;inset:-1px;border:4px solid #e0483a;border-radius:inherit;clip-path:inset(0 calc(100% - var(--tp-radius) - 1px) 0 0);pointer-events:none}
 #shopHome .shTop>h1[style*="border-left"]{border-top-left-radius:0!important;border-bottom-left-radius:0!important}
 
 /* ---------- side menu: never scrolls sideways ---------- */
@@ -243,3 +244,9 @@ body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJ
 #shopHome .tpNav button[data-tpn="ex"]{color:var(--tp-accent)}
 @media (max-width:819px){#shopHome .tpNav{order:9;margin-left:0;width:100%;display:flex}#shopHome .tpNav button{flex:1;justify-content:center;padding:0 6px!important;font-size:13px!important}}
 body #shopHome .shTop .tpNav button:not(.on){background:transparent!important;border:0!important}
+
+/* ---------- v66.18 back tile: same height as the title beside it, arrow centered ---------- */
+.tpBkIn,body.tpNoHdr #mod .mh>.tpBkIn,body.tpNoHdr #mod .tpBkH,#shopHome .tpBkIn{width:var(--bk,40px)!important;height:var(--bk,40px)!important;min-width:var(--bk,40px)!important;min-height:var(--bk,40px)!important;padding:0!important;display:inline-grid!important;place-items:center!important;line-height:0!important;font-size:0!important;border-radius:var(--tp-radius-sm)!important;border:var(--tp-edge)!important;background:rgba(255,255,255,.05)!important;color:var(--tp-text)!important;vertical-align:middle;flex:none}
+.tpBkIn svg{display:block;width:55%;height:55%}
+.tpBkIn:hover{background:rgba(255,255,255,.09)!important}
+body.tpNoHdr #mod .tpBkH{margin:0 12px 0 0!important;position:relative;top:-2px}
