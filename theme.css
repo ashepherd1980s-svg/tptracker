@@ -105,3 +105,33 @@
 @media screen and (min-width:820px){
   #shopHome.tpJobAny .xneed{background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;border-left:4px solid var(--tp-brand)!important;box-shadow:none!important;border-radius:14px!important}
 }
+
+/* ---------- Job notes (above Quick access, computer and phone) ---------- */
+#shopHome .tpNotes{margin:6px 0 14px;padding:14px 16px;border-radius:var(--tp-radius-panel);background:var(--tp-glass-panel);border:1px solid var(--tp-glass-panel-edge)}
+#shopHome .tpNotes .tnHead{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+#shopHome .tpNotes h3{margin:0;font:var(--tp-head-weight) 20px var(--tp-font-head)!important;font-style:normal!important;color:var(--tp-text);border:0!important;padding:0!important}
+#shopHome .tpNotes .tnCnt{font-size:13px;font-weight:700;color:var(--tp-text-muted);background:rgba(255,255,255,.08);border-radius:10px;padding:3px 9px}
+#shopHome .tpNotes .tnAdd{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+#shopHome .tpNotes .tnText{width:auto!important;flex:1 1 260px;min-width:0;min-height:46px;padding:0 14px;border-radius:10px;border:1px solid var(--tp-line);background:rgba(0,0,0,.25);color:var(--tp-text);font:16px var(--tp-font)}
+#shopHome .tpNotes .tnDue{width:auto!important;flex:0 0 auto;min-height:46px;padding:0 10px;border-radius:10px;border:1px solid var(--tp-line);background:rgba(0,0,0,.25);color:var(--tp-text);font:15px var(--tp-font);color-scheme:dark}
+#shopHome .tpNotes .tnPri,#shopHome .tpNotes .tnAddB{width:auto!important;flex:0 0 auto;min-height:46px;padding:0 16px;border-radius:10px;font-weight:700;font-size:15px}
+#shopHome .tpNotes .tnPri{background:transparent;border:1px solid var(--tp-line);color:var(--tp-text-muted)}
+#shopHome .tpNotes .tnPri[aria-pressed="true"]{background:rgba(224,72,58,.18);border-color:#e0483a;color:#ff8a7f}
+#shopHome .tpNotes .tnAddB{background:var(--tp-accent);border:0;color:#06191a}
+#shopHome .tpNotes .tnList{display:flex;flex-direction:column;gap:6px}
+#shopHome .tpNotes .tnRow{display:flex;align-items:flex-start;gap:12px;padding:10px 10px 10px 12px;border-radius:10px;background:var(--tp-glass);border:1px solid var(--tp-glass-edge);border-left:4px solid transparent}
+#shopHome .tpNotes .tnRow.pri{border-left-color:#e0483a}
+#shopHome .tpNotes .tnChk{flex:none;width:28px;height:28px;min-height:28px;padding:0;margin-top:1px;border-radius:8px;border:2px solid var(--tp-text-muted);background:transparent;color:#06191a;font-weight:900;font-size:16px;line-height:1;display:grid;place-items:center}
+#shopHome .tpNotes .tnChk[aria-pressed="true"]{background:var(--tp-accent);border-color:var(--tp-accent)}
+#shopHome .tpNotes .tnBody{flex:1;min-width:0}
+#shopHome .tpNotes .tnTx{font-size:16px;color:var(--tp-text);line-height:1.35;overflow-wrap:anywhere}
+#shopHome .tpNotes .tnMeta{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:4px;font-size:13px;color:var(--tp-text-muted)}
+#shopHome .tpNotes .tnUrg{color:#ff8a7f;font-weight:800;letter-spacing:.04em}
+#shopHome .tpNotes .tnDueC{color:var(--tp-text)}#shopHome .tpNotes .tnDueC.late{color:#ff8a7f;font-weight:700}
+#shopHome .tpNotes .tnIco{flex:none;width:34px;height:34px;min-height:34px;padding:0;border-radius:8px;background:transparent;border:1px solid transparent;color:var(--tp-text-muted);font-size:18px;line-height:1}
+#shopHome .tpNotes .tnIco:hover{border-color:var(--tp-line);color:var(--tp-text)}#shopHome .tpNotes .tnIco.on{color:#ff8a7f}
+#shopHome .tpNotes .tnRow.done .tnTx{text-decoration:line-through;color:var(--tp-text-muted)}#shopHome .tpNotes .tnRow.done{opacity:.75}
+#shopHome .tpNotes .tnEmpty{color:var(--tp-text-muted);font-size:14px;padding:4px 2px}
+#shopHome .tpNotes .tnDoneF{margin-top:10px}#shopHome .tpNotes .tnDoneF>summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--tp-text-muted);padding:6px 2px;list-style:none}
+#shopHome .tpNotes .tnDoneF>summary::-webkit-details-marker{display:none}#shopHome .tpNotes .tnDoneF>summary::before{content:"\25B8\00a0\00a0"}#shopHome .tpNotes .tnDoneF[open]>summary::before{content:"\25BE\00a0\00a0"}
+#shopHome .tpNotes .tnDoneF .tnList{margin-top:6px}
