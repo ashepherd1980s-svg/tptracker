@@ -344,3 +344,33 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 #shp:not(.rcvPg) .soDay .rec>b{font-size:19px!important}
 #shp:not(.rcvPg) .soDay .rec>small{font-size:15px!important}
 #shp:not(.rcvPg) .soDay .rec .row>button{flex:1 1 0!important;min-height:38px!important;font-size:14.5px!important}
+
+/* =====================================================================
+   v66.35 Start / Track / End My Day: same sizes and fonts as the rest of the app
+   ===================================================================== */
+/* back tile arrow: fixed size so it always shows */
+.tpBkIn svg{width:calc(var(--bk,40px) * .56)!important;height:calc(var(--bk,40px) * .56)!important;flex:none}
+/* page title */
+#mod .mh.xmh>h2{font:var(--tp-head-weight) 30px/1.15 var(--tp-font-head)!important;font-style:normal!important;letter-spacing:0!important}
+/* job banner: like the job page header */
+#mod .rec.xjf{padding:12px 16px!important;margin:12px 0 var(--tp-stack)!important;background:var(--tp-glass-panel)!important;border:1px solid var(--tp-glass-edge)!important;border-radius:var(--tp-radius)!important}
+#mod .rec.xjf b{display:block;font:800 20px/1.2 var(--tp-font-head)!important;font-style:normal!important;color:var(--tp-text)!important}
+#mod .rec.xjf small{display:block;font:500 14px var(--tp-font)!important;color:var(--tp-text-muted)!important;margin-top:2px}
+#mod .rec.xjf .xjfd{font:800 16px var(--tp-font-head)!important;color:var(--tp-text)!important}
+/* progress card */
+#mod .xprog{border-radius:var(--tp-radius)!important;background:var(--tp-glass-panel)!important;border:1px solid var(--tp-glass-edge)!important}
+/* step buttons: selected step in teal */
+#mod .xsteps{gap:var(--tp-gap)!important}
+#mod .xsteps button{min-height:44px!important;border-radius:var(--tp-radius)!important;font:700 15px var(--tp-font)!important;background:transparent!important;border:var(--tp-edge)!important;color:var(--tp-text)!important}
+#mod .xsteps button.on{background:var(--tp-accent)!important;border-color:var(--tp-accent)!important;color:#06191a!important}
+#mod .xsteps button.ok:not(.on){border-color:#2f7d4a!important}
+/* Day / Night toggle: the selected shift is colored again */
+#mod .xseg{border-radius:999px!important;padding:4px!important;background:rgba(255,255,255,.03)!important;border:var(--tp-edge)!important;display:inline-flex;gap:4px}
+#mod .xseg button{min-height:40px!important;min-width:120px;border:0!important;border-radius:999px!important;background:transparent!important;color:var(--tp-text-muted)!important;font:700 15px var(--tp-font)!important;box-shadow:none!important}
+#mod .xseg button.on{background:#e0a04e!important;color:#1a1206!important}
+#mod .xseg button.on[data-v="Night"]{background:#4a5a8a!important;color:#fff!important}
+/* section labels on these pages */
+#mod .xjd h3,#mod .xstep h3,#mod .xsec{letter-spacing:var(--tp-label-spacing)}
+#mod .rec.xjf{position:relative}
+#mod .mh button[data-qk="sh_wrap"]{background:var(--tp-accent)!important;border:0!important;color:#06191a!important;font:700 15px var(--tp-font)!important;border-radius:var(--tp-radius)!important;min-height:42px!important}
+@media (max-width:819px){#mod .xsteps button{font-size:13px!important;padding:0 4px!important;white-space:nowrap}#mod .mh.xmh>h2{font-size:24px!important}#mod .xseg button{min-width:100px}}
