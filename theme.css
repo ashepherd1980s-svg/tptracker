@@ -420,3 +420,18 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 #mod .rec.trk .trh.hasc .trc{order:1;flex:1 1 auto;font:800 12.5px/1.2 var(--tp-font-head);letter-spacing:.08em;text-transform:uppercase;color:var(--tp-text-muted);align-self:center}
 #mod .rec.trk .trh.hasc>span{order:2}
 #mod .rec.trk .trh.hasc>b{order:3;flex:0 0 100%!important}
+/* v66.40 smaller, centered + */
+#shp .trHd button.trPlus{width:32px!important;height:32px!important;min-height:32px!important;font-size:0!important;border-radius:var(--tp-radius-sm)!important;position:relative}
+#shp .trHd button.trPlus::before,#shp .trHd button.trPlus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2.4px;border-radius:2px;background:#06191a;transform:translate(-50%,-50%)}
+#shp .trHd button.trPlus::after{transform:translate(-50%,-50%) rotate(90deg)}
+
+/* ---------- v66.40 End My Day: Daily Reports list ---------- */
+#shp.eodPg .rec.drp{padding:12px 16px!important;margin:0 0 8px!important}
+#shp.eodPg .drpH{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#shp.eodPg .drpH>div:first-child{flex:1;min-width:200px}
+#shp.eodPg .drpH b{display:block;font:800 17px/1.25 var(--tp-font-head)!important;font-style:normal!important;color:var(--tp-text)}
+#shp.eodPg .drpH small{display:block;font:500 13.5px var(--tp-font)!important;color:var(--tp-text-muted)!important}
+#shp.eodPg .drpA{display:flex;gap:8px;flex:none}
+#shp.eodPg .drpA button{flex:0 0 auto!important;min-height:36px!important;padding:0 14px!important;font:700 13.5px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;margin:0!important}
+#shp.eodPg .drpNow{border-color:rgba(79,179,172,.35)!important}
+#shp.eodPg h2.sec{margin-top:16px!important}
