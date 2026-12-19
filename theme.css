@@ -727,3 +727,7 @@ button.tpExF:hover{color:var(--tp-text)!important;border-color:var(--tp-accent)!
 @media (max-width:819px){#mod .mh .tpDayNav{order:9;margin-left:0;width:100%;display:flex}#mod .mh .tpDayNav button{flex:1!important;justify-content:center;padding:0 6px!important;font-size:13px!important}}
 #mod .mh>button[data-qk="sh_wrap"]{display:none!important}
 @media (max-width:819px){#mod .mh .tpDayNav{box-sizing:border-box;max-width:100%}#mod .mh .tpDayNav button{min-width:0!important;padding:0 4px!important;font-size:12.5px!important}}
+
+/* ---------- v66.60 Check In list: every row has the same edge, so names line up; more room after the green line ---------- */
+#mod .xcrew .qrow2{border-left:4px solid transparent!important;padding-left:14px!important;box-sizing:border-box}
+#mod .xcrew .qrow2[style*="border-left"]{border-left-color:#2f9e5b!important}
