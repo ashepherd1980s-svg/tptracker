@@ -701,3 +701,13 @@ body:has(#shp.qdsr) #rpt64{display:none!important}
 /* v66.54 export folder button beside Export Today */
 body #shopHome .shTop .tpNav button.tpExF{min-width:38px!important;padding:0 10px!important;justify-content:center;color:var(--tp-text-muted)!important}
 body #shopHome .shTop .tpNav button.tpExF:hover{color:var(--tp-text)!important}
+
+/* ---------- v66.55 folder button beside every export / save ---------- */
+button.tpExF{display:inline-flex!important;align-items:center;justify-content:center;flex:none!important;width:38px!important;min-width:38px!important;min-height:38px!important;height:38px;padding:0!important;margin:0!important;border-radius:var(--tp-radius-sm)!important;background:transparent!important;border:var(--tp-edge)!important;color:var(--tp-text-muted)!important}
+button.tpExF:hover{color:var(--tp-text)!important;border-color:var(--tp-accent)!important}
+#mod .soNav button.tpExF,#mod .mh .soNav button.tpExF{border:0!important;margin-left:2px!important}
+#shp.qdsr>.row button.tpExF{height:40px;min-height:40px!important;width:40px!important}
+#shp.qcPg .qcAct button.tpExF{height:44px;min-height:44px!important;width:44px!important}
+#shp.eodPg .drpHd{display:flex;align-items:center;gap:10px}
+#shp.eodPg .drpHd h2.sec{margin:0!important}
+#shp.eodPg .drpHd button.tpExF{margin-left:auto!important;height:34px;min-height:34px!important;width:34px!important}
