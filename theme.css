@@ -337,3 +337,4 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 /* v66.30 report buttons a touch smaller again */
 #shp .rec .row>button{min-height:30px!important;padding:0 12px!important;font-size:13px!important}
 #shp .rec .row{margin-top:8px!important;gap:6px!important}
+#mod:has(.rcvPg) #rfCard{display:none!important}
