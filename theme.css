@@ -116,7 +116,7 @@
 #shopHome.tpJobAny .xneed summary b{font-weight:var(--tp-head-weight)!important}
 @media screen and (min-width:820px){
   #shopHome.tpJobAny .xneed{background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;box-shadow:none!important;border-radius:var(--tp-radius)!important;position:relative}
-  #shopHome.tpJobAny .xneed::before{content:"";position:absolute;inset:-1px;border:4px solid var(--tp-brand);border-radius:inherit;clip-path:inset(0 calc(100% - var(--tp-radius) - 1px) 0 0);pointer-events:none}
+  #shopHome.tpJobAny .xneed::before{content:"";position:absolute;inset:-1px;border:4px solid var(--tp-brand);border-radius:inherit;clip-path:inset(0 calc(100% - 7px) 0 0);pointer-events:none}
 }
 
 /* ---------- Job notes (above Quick access, computer and phone) ---------- */
@@ -213,10 +213,10 @@ body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJ
    the job/status color is a straight bar just inside the left edge ---------- */
 :is(#shSide,#shopHome,#mod) .tpBar{position:relative;border-left:var(--tp-edge)!important}
 /* the color bar runs down the left edge and follows the rounded corners at the top and bottom */
-:is(#shSide,#shopHome,#mod) .tpBar::before{content:""!important;position:absolute!important;inset:-1px!important;width:auto!important;height:auto!important;background:none!important;border:var(--tpbw,4px) solid var(--tpbc,var(--tp-brand))!important;border-radius:inherit!important;clip-path:inset(0 calc(100% - var(--tp-radius) - 1px) 0 0)!important;transform:none!important;display:block!important;pointer-events:none;box-sizing:border-box!important}
+:is(#shSide,#shopHome,#mod) .tpBar::before{content:""!important;position:absolute!important;inset:-1px!important;width:auto!important;height:auto!important;background:none!important;border:var(--tpbw,4px) solid var(--tpbc,var(--tp-brand))!important;border-radius:inherit!important;clip-path:inset(0 calc(100% - var(--tpbw,4px) - 3px) 0 0)!important;transform:none!important;display:block!important;pointer-events:none;box-sizing:border-box!important}
 :is(#shSide,#shopHome,#mod) .tpBar>*{position:relative}
 #shopHome .tpNotes .tnRow.pri{border-left:var(--tp-edge)!important;position:relative}
-#shopHome .tpNotes .tnRow.pri::before{content:"";position:absolute;inset:-1px;border:4px solid #e0483a;border-radius:inherit;clip-path:inset(0 calc(100% - var(--tp-radius) - 1px) 0 0);pointer-events:none}
+#shopHome .tpNotes .tnRow.pri::before{content:"";position:absolute;inset:-1px;border:4px solid #e0483a;border-radius:inherit;clip-path:inset(0 calc(100% - 7px) 0 0);pointer-events:none}
 #shopHome .shTop>h1[style*="border-left"]{border-top-left-radius:0!important;border-bottom-left-radius:0!important}
 
 /* ---------- side menu: never scrolls sideways ---------- */
@@ -258,3 +258,7 @@ body.tpNoHdr #mod .tpBkH{margin:0 12px 0 0!important;position:relative;top:-2px}
 #shopHome.tpJobAny .xneed{padding:0!important}
 #shopHome.tpJobAny .xneed>summary{min-height:56px!important;padding:0 18px 0 22px!important}
 #shopHome.tpJobAny .xneed[open]>:not(summary){padding:0 18px 14px 22px}
+
+/* ---------- v66.20 Export Today looks like the Priority Notes Add button ---------- */
+body #shopHome .shTop .tpNav button[data-tpn="ex"]{background:var(--tp-accent)!important;color:#06191a!important;border-radius:var(--tp-radius-sm)!important;margin-left:4px!important}
+body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)}
