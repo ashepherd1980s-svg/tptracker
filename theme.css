@@ -406,3 +406,17 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 #mod .rec.trk .xbtns>button.xdone:not(.pri){background:transparent!important;color:#5fd18f!important}
 #mod .rec.trk .xbtns>button.xcarry{background:#e0a04e!important;border:1px solid #e0a04e!important;color:#1a1206!important}
 #mod .rec.trk .xbtns>button{display:inline-flex!important;align-items:center;justify-content:center!important;text-align:center!important}
+
+/* ---------- v66.39 Track My Day: Ongoing Tasks header with +, Delete Task on the component line ---------- */
+#shp .trHd{display:flex;align-items:center;gap:12px;margin:6px 0 10px}
+#shp .trHd h2.sec{margin:0!important}
+#shp .trCnt{font-size:13px;font-weight:700;color:var(--tp-text-muted);background:rgba(255,255,255,.08);border-radius:10px;padding:3px 9px}
+#shp .trHd button.trPlus{flex:none!important;margin-left:auto!important;width:40px!important;height:40px;min-height:40px!important;padding:0!important;border-radius:var(--tp-radius)!important;background:var(--tp-accent)!important;border:0!important;color:#06191a!important;font:800 24px/1 var(--tp-font)!important;display:grid!important;place-items:center}
+#shp .trAdd{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px;padding:12px;border-radius:var(--tp-radius);background:var(--tp-glass-panel);border:1px solid var(--tp-glass-edge)}
+#shp .trAdd[hidden]{display:none}
+#shp .trAdd input{flex:1 1 200px;min-height:44px;padding:0 12px;border-radius:var(--tp-radius)!important;border:var(--tp-edge);background:rgba(0,0,0,.25);color:var(--tp-text);font:15px var(--tp-font);width:auto!important}
+#shp .trAdd input:first-child{flex:0 1 220px}
+#shp .trAdd button{flex:0 0 auto!important;min-height:44px!important}
+#mod .rec.trk .trh.hasc .trc{order:1;flex:1 1 auto;font:800 12.5px/1.2 var(--tp-font-head);letter-spacing:.08em;text-transform:uppercase;color:var(--tp-text-muted);align-self:center}
+#mod .rec.trk .trh.hasc>span{order:2}
+#mod .rec.trk .trh.hasc>b{order:3;flex:0 0 100%!important}
