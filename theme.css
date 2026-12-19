@@ -679,3 +679,22 @@ body:has(#shp.qdsr) #rpt64{display:none!important}
 #shp.qdsr details.qci{margin:0 0 6px!important;padding:0 10px!important;border-radius:var(--tp-radius)!important}
 #shp.qdsr details.qci>summary{padding:8px 0!important;min-height:0!important}
 #shp.qdsr details.qci[open]>.rec{margin:0 0 10px!important}
+
+/* ---------- v66.51 Crew Roster: one-row Add a person at the top ---------- */
+#mod:has(#shp.rosPg) #rmBtn{display:none!important}
+#shp.rosPg .rosAdd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 6px;padding:10px 12px;border-radius:var(--tp-radius);background:var(--tp-glass);border:1px solid var(--tp-glass-edge)}
+#shp.rosPg .rosAdd>b{flex:none;font:800 12.5px var(--tp-font-head);letter-spacing:var(--tp-label-spacing);text-transform:uppercase;color:var(--tp-text-muted);margin-right:4px}
+#shp.rosPg .rosAdd input,#shp.rosPg .rosAdd select{min-height:34px!important;height:34px;padding:0 10px!important;border-radius:var(--tp-radius-sm)!important;border:var(--tp-edge)!important;background:rgba(0,0,0,.25)!important;color:var(--tp-text)!important;font:14px var(--tp-font)!important;margin:0!important;box-sizing:border-box;color-scheme:dark}
+#shp.rosPg .rosAdd #rnN{flex:1 1 180px;width:auto!important;min-width:140px}
+#shp.rosPg .rosAdd #rnT{flex:0 1 220px;width:auto!important}
+#shp.rosPg .rosAdd #rnP{flex:0 1 150px;width:auto!important;min-width:120px}
+#shp.rosPg .rosAdd #rnS{flex:0 0 88px;width:88px!important}
+#shp.rosPg .rosAdd button{flex:none!important;width:auto!important;min-height:34px!important;height:34px;padding:0 18px!important;font:700 14px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;margin:0!important}
+#shp.rosPg .rosMore{margin:12px 0 0!important;gap:8px}
+#shp.rosPg .rosMore button{flex:none!important;width:auto!important;min-height:34px!important;padding:0 14px!important;font:700 13px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important}
+@media (max-width:760px){
+ #shp.rosPg .rosAdd>b{flex:1 1 100%}
+ #shp.rosPg .rosAdd #rnN,#shp.rosPg .rosAdd #rnT{flex:1 1 100%}
+ #shp.rosPg .rosAdd #rnP{flex:1 1 0}
+ #shp.rosPg .rosAdd button{flex:0 0 auto!important}
+}
