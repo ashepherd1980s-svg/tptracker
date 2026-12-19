@@ -207,3 +207,10 @@ body.tpEnter #mod:not([hidden]),body.tpEnter #home:not([hidden]){animation:tpFad
 #shopHome .tpNotes .tnIco{width:30px!important;height:30px!important;min-height:30px!important;font-size:16px!important}
 /* phone: Quick access gets the same quiet label */
 body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary b{font:800 var(--tp-label-size)/1 var(--tp-font-head)!important;letter-spacing:var(--tp-label-spacing)!important;text-transform:uppercase;color:var(--tp-text-muted)!important;font-style:normal!important;padding-bottom:10px!important}
+
+/* ---------- v66.15 straight color bars: cards with a colored left bar get square left corners ---------- */
+.tpBar,.qpk,#shSide .xjob,#shSide .tpBar,#shopHome .tpBar,#shopHome .qpk,#shopHome .rec.xneed,#mod .tpBar,#mod .rec.xjf,#mod .rec.accCard,#vc .vcB,#vc .vcStat,#mod #vc .vcB,#mod #vc .vcStat,#mod button.tpBar,#shopHome button.tpBar,#shSide button.tpBar,#shopHome .tpNotes .tnRow.pri,#shopHome .shTop>h1[style*="border-left"]{border-top-left-radius:0!important;border-bottom-left-radius:0!important}
+
+/* ---------- side menu: never scrolls sideways ---------- */
+#shSide{overflow-x:hidden!important}
+#shSide>*{max-width:100%;box-sizing:border-box}
