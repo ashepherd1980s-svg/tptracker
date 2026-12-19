@@ -640,3 +640,42 @@ body.tpmob #wxBar,body.shphone #wxBar{padding-right:56px!important}
 #mod #shp.rosPg .rosR a.rosPh:hover{color:var(--tp-accent)!important}
 #shp.rosPg .rosR button{white-space:nowrap}
 @media (min-width:761px){#shp.rosPg .rosR button[data-lof]{width:118px!important}}
+
+/* ---------- v66.50 Daily Report editor: date card spacing, no cloud strip, Word / Paste Notes hidden,
+   Save Report, compact two-column fields ---------- */
+#shp.qdsr{overflow-x:hidden}
+#shp.qdsr>.rec:first-child{padding:12px 16px 12px 18px!important;margin:4px 0 10px!important;border-radius:var(--tp-radius)!important;background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important}
+#shp.qdsr>.rec:first-child b{display:block;font:var(--tp-head-weight) 19px/1.25 var(--tp-font-head)!important;margin:0 0 4px!important}
+#shp.qdsr>.rec:first-child small{display:block;font-size:13px;line-height:1.4;color:var(--tp-text-muted)}
+body:has(#shp.qdsr) #rpt64{display:none!important}
+#shp.qdsr [data-qa="dsrword"],#shp.qdsr .rec.xpaste{display:none!important}
+#shp.qdsr>.row:has([data-qa="dsrsave"]){margin:0 0 8px!important;gap:var(--tp-gap)}
+#shp.qdsr button.dsrSaveB{flex:0 0 auto!important;width:auto!important;min-height:40px!important;padding:0 22px!important;font:700 14.5px var(--tp-font)!important;border-radius:var(--tp-radius)!important;margin:0!important}
+#shp.qdsr>.row button[data-qa="dsrday"]{flex:0 0 auto!important;width:auto!important;min-height:40px!important;padding:0 16px!important;font:700 14px var(--tp-font)!important;border-radius:var(--tp-radius)!important;margin:0!important}
+/* section headers */
+#shp.qdsr>details{border-bottom:1px solid var(--tp-line)!important}
+#shp.qdsr>details>summary{padding:9px 4px!important;font:800 15.5px var(--tp-font)!important;min-height:0!important;color:var(--tp-text)!important}
+#shp.qdsr details.qci>summary{padding:7px 4px!important;font:700 14px var(--tp-font)!important}
+/* fields: small label over a short input */
+#shp.qdsr label:not(.chk):not(.qtb){display:block;margin:0 0 8px!important;font:600 12.5px var(--tp-font)!important;color:var(--tp-text-muted)!important;letter-spacing:.01em}
+#shp.qdsr label:not(.chk):not(.qtb)>input:not([type=checkbox]):not([type=file]),#shp.qdsr label:not(.chk):not(.qtb)>select,#shp.qdsr label:not(.chk):not(.qtb)>textarea{display:block;width:100%!important;max-width:100%!important;box-sizing:border-box!important;margin:3px 0 0!important;min-height:36px!important;height:36px;padding:0 10px!important;border-radius:var(--tp-radius-sm)!important;border:var(--tp-edge)!important;background:rgba(0,0,0,.25)!important;color:var(--tp-text)!important;font:15px var(--tp-font)!important;color-scheme:dark}
+#shp.qdsr label:not(.chk):not(.qtb)>textarea{height:auto;min-height:64px!important;padding:7px 10px!important;line-height:1.4;resize:vertical}
+#shp.qdsr label.chk{margin:0 0 4px!important;padding:4px 0!important;min-height:0!important;align-items:center;gap:8px;font-size:14px}
+#shp.qdsr label.chk input{width:18px!important;height:18px!important;min-height:0!important;margin:0!important}
+#shp.qdsr .rec:not(:first-child){padding:10px 12px!important;margin:4px 0 8px!important}
+#shp.qdsr .rec>small{display:block;margin-bottom:6px}
+#shp.qdsr .qtb{min-height:30px!important;padding:0 10px!important;font-size:13px!important;border-radius:var(--tp-radius-sm)!important}
+#shp.qdsr .row button{min-height:34px!important;padding:0 14px!important;font:700 13.5px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important}
+/* computer: two fields side by side; text boxes, check lists and nested parts stay full width */
+@media (min-width:761px){
+ #shp.qdsr>details[open]{padding-bottom:6px}
+ #shp.qdsr>details[open]::details-content{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:14px}
+ #shp.qdsr>details[open]>*:not(summary){grid-column:1/-1}
+ #shp.qdsr>details[open]>label:not(:has(textarea)){grid-column:auto}
+}
+#shp.qdsr>.rec:first-child{margin-top:12px!important}
+#shp.qdsr details.qci{border-bottom:1px solid var(--tp-line)}
+#shp.qdsr details.qci[open]>.rec{background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;border-radius:var(--tp-radius)!important}
+#shp.qdsr details.qci{margin:0 0 6px!important;padding:0 10px!important;border-radius:var(--tp-radius)!important}
+#shp.qdsr details.qci>summary{padding:8px 0!important;min-height:0!important}
+#shp.qdsr details.qci[open]>.rec{margin:0 0 10px!important}
