@@ -1,0 +1,92 @@
+/* =====================================================================
+   TP Tracker — global theme
+   Change the look of the whole app here. Edit a value in the THEME
+   SETTINGS block and every screen that uses it follows.
+   This file loads last, so it wins over the older styles inside index.html.
+   ===================================================================== */
+
+/* ---------- THEME SETTINGS ---------- */
+:root{
+  /* page and surfaces */
+  --tp-bg:#121314;            /* app background (charcoal black) */
+  --tp-surface:#1c1d1f;       /* cards, bars, side menu panels */
+  --tp-line:#2e3033;          /* dividers and card edges */
+
+  /* text */
+  --tp-text:#ececec;          /* main text */
+  --tp-text-muted:#9a9ea3;    /* smaller / secondary text */
+
+  /* accents (unchanged from the original app) */
+  --tp-accent:#3fb0a8;        /* teal: buttons, highlights */
+  --tp-accent-soft:rgba(79,179,172,.45); /* teal edge on hover / open */
+  --tp-brand:#a3283c;         /* TurbinePROs red */
+
+  /* fonts */
+  --tp-font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;   /* body text */
+  --tp-font-head:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; /* headings (same as the side menu project names) */
+  --tp-head-weight:900;
+
+  /* glass tiles (Quick access and the grouped job tiles) */
+  --tp-glass-panel:rgba(255,255,255,.018);  /* the Quick access box */
+  --tp-glass-panel-edge:rgba(255,255,255,.06);
+  --tp-glass:rgba(255,255,255,.028);        /* each tile */
+  --tp-glass-edge:rgba(255,255,255,.07);
+  --tp-glass-hover:rgba(255,255,255,.055);
+  --tp-glass-blur:14px;
+
+  /* shapes */
+  --tp-radius-tile:12px;
+  --tp-radius-panel:18px;
+}
+
+/* ---------- apply the settings to the app's own color names ---------- */
+@media screen{
+  :root:not([data-theme="light"]){--bg:var(--tp-bg);--card:var(--tp-surface);--line:var(--tp-line);--ink:var(--tp-text);--mute:var(--tp-text-muted)}
+  html,body{background:var(--tp-bg)!important}
+  /* plain background: no photo, no colored glow */
+  body::before,body::after{background:none!important;background-image:none!important}
+}
+
+/* ---------- job landing pages (computer and phone) ---------- */
+/* Receiving / Shipping status cards and What needs me today are hidden for now */
+#shopHome .xrcvst,#shopHome .xshipst,#shopHome .xneed{display:none!important}
+
+/* ---------- computer layout ---------- */
+@media screen and (min-width:820px){
+  /* the top strip and the red alert ticker run right up to the side menu */
+  #wxBar,#rtTk{margin-left:-20px!important;width:calc(100% + 20px)!important;max-width:none!important}
+
+  /* the logo lives in the side menu, so the landing pages drop theirs */
+  #shopHome .shTop>img{display:none!important}
+
+  /* job page header: big name with the job-color bar; no Leave Job / Shop Setup */
+  #shopHome .shTop>button[data-qa="leave"],#shopHome .shTop>button[data-shsetup]{display:none!important}
+  #shopHome .shTop{padding:6px 0 4px!important;margin-bottom:10px!important}
+  #shopHome .shTop>h1[style*="border-left"]{font-size:34px!important;line-height:1.05;border-left-width:8px!important;padding:4px 0 4px 16px!important;margin:0!important}
+  #shopHome .shTop>h1[style*="border-left"] small{display:block;font:600 17px var(--tp-font)!important;color:var(--tp-text-muted);margin-top:6px;letter-spacing:.01em;font-style:normal}
+
+  /* headings use the heading font */
+  #shopHome .shTop>h1[style*="border-left"],#shopHome #qAcc>summary,#shopHome #qAcc>summary b,#shopHome .tpGrp>summary b,#shopHome .qaT b{font-family:var(--tp-font-head)!important;font-style:normal!important;font-weight:var(--tp-head-weight)!important;letter-spacing:0!important}
+  #shopHome #qAcc>summary,#shopHome #qAcc>summary b{font-size:20px!important;color:var(--tp-text)!important}
+  #shopHome .tpGrp>summary b{font-size:18px!important}
+  #shopHome .qaT b{font-size:17px!important}
+
+  /* glass: Quick access box */
+  #shopHome #qAcc{margin-left:0!important;margin-right:0!important;background:var(--tp-glass-panel)!important;border:1px solid var(--tp-glass-panel-edge)!important;box-shadow:none!important;border-radius:var(--tp-radius-panel)!important;backdrop-filter:blur(var(--tp-glass-blur));-webkit-backdrop-filter:blur(var(--tp-glass-blur))}
+
+  /* glass: tiles and group bars */
+  #shopHome .qaT,#shopHome .qlinks.tpGrouped .tpGG>button,#shopHome .tpGrp>summary{background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)!important;backdrop-filter:blur(var(--tp-glass-blur));-webkit-backdrop-filter:blur(var(--tp-glass-blur));transition:background .15s,border-color .15s}
+  #shopHome .qaT:hover,#shopHome .qlinks.tpGrouped .tpGG>button:hover,#shopHome .tpGrp>summary:hover{background:var(--tp-glass-hover)!important;border-color:var(--tp-accent-soft)!important}
+
+  /* grouped tiles: Job Progress, Parts & Logistics, Crew & Safety, Documents */
+  #shopHome .qlinks.tpGrouped{display:flex!important;flex-direction:column;gap:10px;margin-top:14px}
+  #shopHome .tpGrp>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 18px;border-radius:14px}
+  #shopHome .tpGrp>summary::-webkit-details-marker{display:none}
+  #shopHome .tpGrp>summary b{color:var(--tp-text)}
+  #shopHome .tpGrp>summary span{font-size:13px;font-weight:700;color:var(--tp-text-muted);background:rgba(255,255,255,.08);border-radius:10px;padding:3px 9px}
+  #shopHome .tpGrp>summary::after{content:"\25BE";margin-left:auto;color:var(--tp-text-muted);font-size:16px;transition:transform .15s}
+  #shopHome .tpGrp[open]>summary::after{transform:rotate(180deg)}
+  #shopHome .tpGrp[open]>summary{border-color:var(--tp-accent-soft)!important}
+  #shopHome .tpGG{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;padding:10px 0 6px}
+  #shopHome .tpGG>button{min-height:58px;margin:0!important;border-radius:var(--tp-radius-tile)!important;font-size:16px;font-weight:700;color:var(--tp-text);text-align:left;padding:10px 16px!important;width:auto!important}
+}
