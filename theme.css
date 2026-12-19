@@ -435,3 +435,22 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 #shp.eodPg .drpA button{flex:0 0 auto!important;min-height:36px!important;padding:0 14px!important;font:700 13.5px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;margin:0!important}
 #shp.eodPg .drpNow{border-color:rgba(79,179,172,.35)!important}
 #shp.eodPg h2.sec{margin-top:16px!important}
+
+/* ---------- v66.41 ---------- */
+/* Priority Notes counter: green 0-3, yellow 4-10, red over 10 */
+#shopHome .tpNotes .tnCnt.grn{background:rgba(47,158,91,.18)!important;color:#5fd18f!important}
+#shopHome .tpNotes .tnCnt.yel{background:rgba(224,160,78,.18)!important;color:#f0b866!important}
+#shopHome .tpNotes .tnCnt.red{background:rgba(224,72,58,.18)!important;color:#ff8a7f!important}
+/* the Day / Night shift toggle lives on the job page status line */
+#shopHome .tpStat{align-items:center}
+#shopHome .tpStat .tpShift{order:9;margin-left:auto;display:inline-flex;gap:3px;padding:3px;border-radius:999px;border:var(--tp-edge);background:rgba(255,255,255,.03)}
+#shopHome .tpStat .tpShift button{min-height:30px!important;min-width:0!important;padding:0 14px!important;border:0!important;border-radius:999px!important;background:transparent!important;color:var(--tp-text-muted)!important;font:700 13px var(--tp-font)!important;width:auto!important;margin:0!important}
+#shopHome .tpStat .tpShift button.on{background:#e0a04e!important;color:#1a1206!important}
+#shopHome .tpStat .tpShift button[data-v="Night"]{opacity:.4;cursor:not-allowed!important}
+@media (max-width:819px){#shopHome .tpStat .tpShift{order:-1;margin-left:0;margin-bottom:4px;flex-basis:auto}}
+/* Check In crew list: shorter rows, smaller buttons */
+#mod .xcrew{row-gap:0!important}
+#mod .xcrew .qrow2{padding:5px 2px!important;min-height:0!important;gap:10px!important;align-items:center}
+#mod .xcrew .qrow2 .nm b{font-size:15px!important}
+#mod .xcrew .qrow2 .nm small{font-size:12.5px!important}
+#mod .xcrew .qrow2 button{min-height:34px!important;padding:0 16px!important;font:700 13.5px var(--tp-font)!important;border-radius:var(--tp-radius-sm)!important;width:auto!important;flex:none!important;min-width:110px}
