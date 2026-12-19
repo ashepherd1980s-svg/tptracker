@@ -711,3 +711,10 @@ button.tpExF:hover{color:var(--tp-text)!important;border-color:var(--tp-accent)!
 #shp.eodPg .drpHd{display:flex;align-items:center;gap:10px}
 #shp.eodPg .drpHd h2.sec{margin:0!important}
 #shp.eodPg .drpHd button.tpExF{margin-left:auto!important;height:34px;min-height:34px!important;width:34px!important}
+/* v66.57 folder button: icon never squashed, centered, with room around it */
+#mod button.tpExF,#shopHome button.tpExF{padding:0!important;box-sizing:border-box!important;justify-content:center!important;align-items:center!important;line-height:0!important;font-size:0!important;gap:0!important}
+#mod button.tpExF svg,#shopHome button.tpExF svg{flex:none!important;width:18px!important;height:18px!important;min-width:18px;display:block;margin:0!important}
+#shp.qcPg .qcAct button.tpExF{width:44px!important;height:44px!important;margin:0 0 0 2px!important}
+#shp.qdsr>.row button.tpExF{width:40px!important;height:40px!important;margin:0 0 0 2px!important}
+#shp.eodPg .drpHd{margin:16px 0 8px}
+#shp.eodPg .drpHd button.tpExF{width:36px!important;height:36px!important;margin:0 2px 0 auto!important}
