@@ -48,8 +48,9 @@
 }
 
 /* ---------- job landing pages (computer and phone) ---------- */
-/* Receiving / Shipping status cards and What needs me today are hidden for now */
-#shopHome .xrcvst,#shopHome .xshipst,#shopHome .xneed{display:none!important}
+/* Receiving / Shipping status cards are hidden (the Vendor Catalog covers parts out).
+   What needs me today shows on job pages only, right under Quick access. */
+#shopHome .xrcvst,#shopHome .xshipst,#shopHome:not(.tpJobAny) .xneed{display:none!important}
 
 /* ---------- computer layout ---------- */
 @media screen and (min-width:820px){
@@ -89,4 +90,18 @@
   #shopHome .tpGrp[open]>summary{border-color:var(--tp-accent-soft)!important}
   #shopHome .tpGG{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;padding:10px 0 6px}
   #shopHome .tpGG>button{min-height:58px;margin:0!important;border-radius:var(--tp-radius-tile)!important;font-size:16px;font-weight:700;color:var(--tp-text);text-align:left;padding:10px 16px!important;width:auto!important}
+}
+
+/* ---------- side menu ---------- */
+@media screen and (min-width:820px){
+  /* a little room between the projects in the list */
+  #shSide .xjob{margin-bottom:8px!important}
+}
+
+/* ---------- What needs me today (job pages) ---------- */
+#shopHome.tpJobAny .xneed{margin:10px 0!important}
+#shopHome.tpJobAny .xneed summary,#shopHome.tpJobAny .xneed summary *{font-family:var(--tp-font-head)!important;font-style:normal!important}
+#shopHome.tpJobAny .xneed summary b{font-weight:var(--tp-head-weight)!important}
+@media screen and (min-width:820px){
+  #shopHome.tpJobAny .xneed{background:var(--tp-glass)!important;border:1px solid var(--tp-glass-edge)!important;border-left:4px solid var(--tp-brand)!important;box-shadow:none!important;border-radius:14px!important}
 }
