@@ -250,3 +250,11 @@ body #shopHome .shTop .tpNav button:not(.on){background:transparent!important;bo
 .tpBkIn svg{display:block;width:55%;height:55%}
 .tpBkIn:hover{background:rgba(255,255,255,.09)!important}
 body.tpNoHdr #mod .tpBkH{margin:0 12px 0 0!important;position:relative;top:-2px}
+
+/* ---------- v66.19 What needs me today: same label style as the other sections, no timestamp ---------- */
+#shopHome .xneed>summary b{font:800 var(--tp-label-size)/1.2 var(--tp-font-head)!important;letter-spacing:var(--tp-label-spacing)!important;text-transform:uppercase;color:var(--tp-text-muted)!important;font-style:normal!important}
+#shopHome .xneed>summary b small{display:none!important}
+#shopHome .xneed>summary{min-height:52px;display:flex;align-items:center}
+#shopHome.tpJobAny .xneed{padding:0!important}
+#shopHome.tpJobAny .xneed>summary{min-height:56px!important;padding:0 18px 0 22px!important}
+#shopHome.tpJobAny .xneed[open]>:not(summary){padding:0 18px 14px 22px}
