@@ -34,9 +34,21 @@
   --tp-glass-hover:rgba(255,255,255,.055);
   --tp-glass-blur:14px;
 
-  /* shapes */
+  /* shapes and spacing: one scale used everywhere */
+  --tp-radius-sm:8px;         /* small chips, icon buttons */
+  --tp-radius:12px;           /* buttons, inputs, tiles, cards */
   --tp-radius-tile:12px;
-  --tp-radius-panel:18px;
+  --tp-radius-panel:16px;     /* big panels (Notes, Quick access) */
+  --tp-gap:10px;              /* space between tiles and rows */
+  --tp-edge:1px solid var(--tp-line); /* the one border style */
+
+  /* section labels (quiet uppercase, like PROJECTS in the side menu) */
+  --tp-label-size:12.5px;
+  --tp-label-spacing:.14em;
+
+  /* motion */
+  --tp-ease:cubic-bezier(.2,.7,.2,1);
+  --tp-fast:.15s;
 }
 
 /* ---------- apply the settings to the app's own color names ---------- */
@@ -135,3 +147,63 @@
 #shopHome .tpNotes .tnDoneF{margin-top:10px}#shopHome .tpNotes .tnDoneF>summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--tp-text-muted);padding:6px 2px;list-style:none}
 #shopHome .tpNotes .tnDoneF>summary::-webkit-details-marker{display:none}#shopHome .tpNotes .tnDoneF>summary::before{content:"\25B8\00a0\00a0"}#shopHome .tpNotes .tnDoneF[open]>summary::before{content:"\25BE\00a0\00a0"}
 #shopHome .tpNotes .tnDoneF .tnList{margin-top:6px}
+
+
+/* =====================================================================
+   v66.13 polish
+   ===================================================================== */
+
+/* ---------- quiet section labels: Notes, Quick access, tile groups ---------- */
+#shopHome .tpNotes h3,#shopHome #qAcc>summary b,#shopHome .tpGrp>summary b{font:800 var(--tp-label-size)/1 var(--tp-font-head)!important;letter-spacing:var(--tp-label-spacing)!important;text-transform:uppercase;color:var(--tp-text-muted)!important;font-style:normal!important}
+
+/* ---------- Quick access: always open, no Close / arrow ---------- */
+#shopHome #qAcc>summary{pointer-events:none;list-style:none}
+#shopHome #qAcc>summary::-webkit-details-marker{display:none}
+#shopHome #qAcc>summary::marker{content:""}
+#shopHome #qAcc>summary::before,#shopHome #qAcc>summary::after{display:none!important}
+#shopHome #qAcc>summary>*:not(b){display:none!important}
+
+/* ---------- status line under the job name ---------- */
+#shopHome .tpStat{display:flex;flex-wrap:wrap;gap:6px 18px;margin:-2px 0 14px;padding-left:24px;font-size:14px;color:var(--tp-text-muted)}
+#shopHome .tpStat span{display:inline-flex;align-items:center;gap:7px}
+#shopHome .tpStat .dot{width:7px;height:7px;border-radius:50%;background:#55595e;display:inline-block}
+#shopHome .tpStat .dot.on{background:var(--tp-accent)}
+#shopHome .tpStat .dot.red{background:#e0483a}
+@media (max-width:819px){#shopHome .tpStat{padding-left:4px;margin-top:4px}}
+
+/* ---------- simple line icons on tiles ---------- */
+#shopHome .tpIc{display:inline-grid;place-items:center;flex:none;width:22px;height:22px;color:var(--tp-accent);opacity:.9}
+#shopHome .tpIc svg{width:20px;height:20px}
+#shopHome .qaT{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:8px}
+#shopHome .qlinks button{display:flex!important;align-items:center!important;gap:10px}
+@media (max-width:819px){#shopHome .qlinks button{flex-direction:column;align-items:flex-start!important;justify-content:space-between}}
+
+/* ---------- one roundness, thin edges, no heavy shadows (job pages and every page) ---------- */
+#shopHome .rec,#shopHome .qaT,#shopHome .qlinks button,#shopHome .tpGrp>summary,#shopHome .tpNotes .tnRow,
+#mod .rec,#mod .card,#mod .stats>*{border-radius:var(--tp-radius)!important;box-shadow:none!important}
+#shopHome .tpNotes,#shopHome #qAcc{border-radius:var(--tp-radius-panel)!important;box-shadow:none!important}
+#shopHome input,#shopHome select,#shopHome textarea,#mod input,#mod select,#mod textarea{border-radius:var(--tp-radius)!important;box-shadow:none!important}
+#shopHome button:not(.tpBkIn):not(.tnChk):not(.tnIco),#mod button:not(.tpBkIn):not(.chip){border-radius:var(--tp-radius)!important;box-shadow:none!important}
+#shopHome .qaG,#shopHome .tpGG,#shopHome .tpNotes .tnList{gap:var(--tp-gap)!important}
+
+/* ---------- smooth, small transitions ---------- */
+@keyframes tpFade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+body.tpEnter #mod:not([hidden]),body.tpEnter #home:not([hidden]){animation:tpFade .22s var(--tp-ease)}
+#shopHome details[open]>*:not(summary),#mod details[open]>*:not(summary){animation:tpFade .18s var(--tp-ease)}
+#shopHome button,#mod button,#shSide button{transition:background var(--tp-fast),border-color var(--tp-fast),color var(--tp-fast),opacity var(--tp-fast)}
+@media (prefers-reduced-motion:reduce){body.tpEnter #mod,body.tpEnter #home,#shopHome details[open]>*,#mod details[open]>*{animation:none!important}}
+
+/* ---------- side menu group labels ---------- */
+#shSide .xlbl{font:800 11.5px/1 var(--tp-font-head);letter-spacing:var(--tp-label-spacing);text-transform:uppercase;color:var(--tp-text-muted);padding:10px 12px 6px}
+
+/* ---------- v66.14 Priority Notes: one line per note, small checkbox ---------- */
+#shopHome .tpNotes .tnRow{align-items:center!important;gap:10px!important;padding:7px 8px 7px 12px!important;min-height:44px}
+#shopHome .tpNotes .tnChk{width:18px!important;height:18px!important;min-height:18px!important;min-width:18px;margin:0!important;border-radius:5px!important;border-width:1.5px!important;font-size:12px!important}
+#shopHome .tpNotes .tnBody{display:flex;align-items:center;gap:10px;min-width:0}
+#shopHome .tpNotes .tnTx{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px!important}
+#shopHome .tpNotes .tnUrg,#shopHome .tpNotes .tnDueC{flex:none;font-size:12px!important;font-weight:700;padding:3px 8px;border-radius:var(--tp-radius-sm);background:rgba(255,255,255,.06);white-space:nowrap;letter-spacing:0}
+#shopHome .tpNotes .tnUrg{background:rgba(224,72,58,.16);color:#ff8a7f}
+#shopHome .tpNotes .tnDueC.late{background:rgba(224,72,58,.16)}
+#shopHome .tpNotes .tnIco{width:30px!important;height:30px!important;min-height:30px!important;font-size:16px!important}
+/* phone: Quick access gets the same quiet label */
+body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary,body.tpmob #shopHome.tpJob.tpJobAny #qAcc>summary b{font:800 var(--tp-label-size)/1 var(--tp-font-head)!important;letter-spacing:var(--tp-label-spacing)!important;text-transform:uppercase;color:var(--tp-text-muted)!important;font-style:normal!important;padding-bottom:10px!important}
