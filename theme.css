@@ -698,3 +698,6 @@ body:has(#shp.qdsr) #rpt64{display:none!important}
  #shp.rosPg .rosAdd #rnP{flex:1 1 0}
  #shp.rosPg .rosAdd button{flex:0 0 auto!important}
 }
+/* v66.54 export folder button beside Export Today */
+body #shopHome .shTop .tpNav button.tpExF{min-width:38px!important;padding:0 10px!important;justify-content:center;color:var(--tp-text-muted)!important}
+body #shopHome .shTop .tpNav button.tpExF:hover{color:var(--tp-text)!important}
