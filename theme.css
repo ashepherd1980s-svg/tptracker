@@ -325,3 +325,8 @@ body #shopHome .shTop .tpNav button[data-tpn="ex"]:hover{filter:brightness(1.08)
 #shp .soDayH button.soDayX{flex:none!important;margin-left:auto!important;min-height:36px!important;padding:0 14px!important;font-size:13.5px!important;background:var(--tp-accent)!important;border-color:var(--tp-accent)!important;color:#06191a!important}
 #shp #soOlder .soDay{padding-top:8px}
 #shp #soOlder .soDay+.soDay{border-top:var(--tp-edge);margin-top:8px}
+/* v66.28 Receiving uses the Shipping layout; its nav buttons get the same colors */
+#mod .mh .soNav button[data-rc="new"]{background:var(--tp-accent)!important;color:#06191a!important}
+#mod .mh .soNav button[data-rc="sum"]{background:#e0a04e!important;color:#1a1206!important}
+#shp.rcvPg .rec[style*="d9534f"]{position:relative}
+#shp.rcvPg .rec[style*="d9534f"]::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:#e0483a;pointer-events:none}
