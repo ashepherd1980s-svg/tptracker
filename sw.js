@@ -1,6 +1,6 @@
 /* Offline cache. The app page is always fetched fresh when online, so updates show up on the next open. */
-const VERSION = "tp-v67-01";
-const FILES = ["./", "./index.html", "./theme.css", "./manifest.webmanifest"];
+const VERSION = "tp-v67-02";
+const FILES = ["./", "./index.html", "./theme.css", "./manifest.webmanifest", "./turbine/", "./turbine/three.min.js", "./turbine/OrbitControls.js"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => Promise.all(FILES.map(f => fetch(new Request(f, { cache: "reload" })).then(r => { if (r && r.ok) return c.put(f, r); }).catch(() => null)))).then(() => self.skipWaiting()));
 });
@@ -20,7 +20,7 @@ self.addEventListener("fetch", e => {
     }));
     return;
   }
-  const page = e.request.mode === "navigate" || /\/(index\.html)?$/.test(u.pathname);
+  const page = !/\/turbine\//.test(u.pathname) && (e.request.mode === "navigate" || /\/(index\.html)?$/.test(u.pathname));
   if (page) {
     /* network first: newest app when online, saved copy when offline */
     e.respondWith(caches.open(VERSION).then(async c => {
